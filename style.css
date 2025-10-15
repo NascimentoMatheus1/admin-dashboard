@@ -1,6 +1,5 @@
 body,
 html {
-  height: 100%;
   margin: 0;
   padding: 0;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
@@ -11,14 +10,17 @@ html {
   padding: 0;
 }
 
+body{
+  height: 100vh;
+}
+
 .container {
   color: white;
   text-align: center;
-  height: 100%;
   box-sizing: border-box;
   display: grid;
   grid-template-columns: 1fr 3fr 1fr;
-  grid-template-rows: repeat(4, 1fr);
+  grid-template-rows: 1fr 1fr 3fr;
   gap: 1px;
 }
 
@@ -28,6 +30,7 @@ img[src$='.svg']{
 }
 
 header {
+  height: 200px;
   padding: 20px 50px;
   color: black;
   background-color: #ffffff;
@@ -130,6 +133,7 @@ nav {
 }
 
 .dashboard-title{
+  margin-top: 20px;
   margin-bottom: 50px;
   display: flex;
   align-items: center;
@@ -163,13 +167,12 @@ nav {
 }
 
 .settings-menu{
-  margin-top: 150px;
+  margin-top: 100px;
 }
 
 article {
   padding: 20px 40px;
   grid-row: 2 / 6;
-  overflow: auto;
   background-color: #e2e8f0;
   color: black;
 }
@@ -180,8 +183,8 @@ article h2{
 
 .articles-container{
   display: grid;
-  gap: 20px;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 }
 
 .card{
@@ -207,7 +210,43 @@ article h2{
 }
 
 aside {
-  background-color: #642cde;
+  padding: 10px 20px;
+  color: black;
+  background-color: #e2e8f0;
   grid-row: 2 / 6;
+  text-align: start;
+}
+
+aside h2{
+  margin: 20px 0px;
+}
+
+.announcements-container, .trending-container{
+  background-color: white;
+  padding: 20px 40px;
+  border-radius: 10px;
+  text-align: start;
+}
+
+.announcements-container span{
+  display: block;
+  width: 100%;
+  border: 1px solid gray;
+  margin: 20px 0px;
+}
+
+.announcement p{
+  color: gray;
+}
+
+.trending{
+  text-align: start;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.trending img{
+  margin-right: 20px;
 }
 
